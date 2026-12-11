@@ -49,17 +49,17 @@ document.addEventListener('click', function(event) {
 
   const href = (link.getAttribute('href') || '').toLowerCase();
 
-  if (
+  const isContact =
     href.startsWith('tel:') ||
     href.includes('wa.me') ||
-    href.includes('whatsapp.com')
-  ) {
-    if (typeof ttq !== 'undefined') {
-      ttq.track('Contact');
-    }
+    href.includes('whatsapp.com');
+
+  if (isContact && typeof ttq !== 'undefined') {
+    ttq.track('Contact');
   }
 });
 </script>
+
 <body>
 <header><div class="wrap nav">
 <a class="brand" href="#"><span class="brandmark">✦</span><span>أون كلين<small>ON CLEAN • تنظيف وراحة</small></span></a>
