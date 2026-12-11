@@ -41,6 +41,25 @@ var e=ttq._i[t]||[],n=0;n<ttq.methods.length;n++)ttq.setAndDefer(e,ttq.methods[n
 </script>
 <!-- TikTok Pixel Code End -->
 </head>
+
+<script>
+document.addEventListener('click', function(event) {
+  const link = event.target.closest('a');
+  if (!link) return;
+
+  const href = (link.getAttribute('href') || '').toLowerCase();
+
+  if (
+    href.startsWith('tel:') ||
+    href.includes('wa.me') ||
+    href.includes('whatsapp.com')
+  ) {
+    if (typeof ttq !== 'undefined') {
+      ttq.track('Contact');
+    }
+  }
+});
+</script>
 <body>
 <header><div class="wrap nav">
 <a class="brand" href="#"><span class="brandmark">✦</span><span>أون كلين<small>ON CLEAN • تنظيف وراحة</small></span></a>
