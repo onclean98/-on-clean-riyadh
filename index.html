@@ -6,6 +6,22 @@
 <meta name="theme-color" content="#071b3b">
 <meta name="description" content="أون كلين لخدمات التنظيف في الرياض. تنظيف الكنب والسجاد والمنازل والمكيفات والخزانات.">
 <title>أون كلين | تنظيف يفتح النفس</title>
+
+<!-- TikTok Pixel Base Code -->
+<script>
+!function (w, d, t) {
+  w.TiktokAnalyticsObject=t;var ttq=w[t]=w[t]||[];
+  ttq.methods=["page","track","identify","instances","debug","on","off","once","ready","alias","group","enableCookie","disableCookie","holdConsent","revokeConsent","grantConsent"];
+  ttq.setAndDefer=function(t,e){t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}; 
+  for(var i=0;i<ttq.methods.length;i++)ttq.setAndDefer(ttq,ttq.methods[i]);
+  ttq.instance=function(t){var e=ttq._i[t]||[];for(var n=0;n<ttq.methods.length;n++)ttq.setAndDefer(e,ttq.methods[n]);return e};
+  ttq.load=function(e,n){var r="https://analytics.tiktok.com/i18n/pixel/events.js",o=n&&n.partner;ttq._i=ttq._i||{};ttq._i[e]=[];ttq._i[e]._u=r;ttq._t=ttq._t||{};ttq._t[e]=+new Date;ttq._o=ttq._o||{};ttq._o[e]=n||{};n=document.createElement("script");n.type="text/javascript";n.async=!0;n.src=r+"?sdkid="+e+"&lib="+t;e=document.getElementsByTagName("script")[0];e.parentNode.insertBefore(n,e)};
+  ttq.load('DCE9D0RC77U4MQDEK5VG');
+  ttq.page();
+}(window, document, 'ttq');
+</script>
+<!-- End TikTok Pixel Base Code -->
+
 <style>
 :root{--navy:#071b3b;--blue:#0875cf;--yellow:#ffc928;--pale:#edf8ff;--ink:#10213c;--muted:#697789}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Tahoma,Arial,sans-serif;color:var(--ink);background:#fff}
@@ -27,39 +43,7 @@ footer{background:#04132b;color:#d5dfed;padding:22px 0;text-align:center;font-si
 @media(max-width:850px){.links{display:none}.hero-grid,.about-grid{grid-template-columns:1fr}.hero{padding:34px 0}.hero-photo{order:2}.hero-photo img{height:330px}.cards{grid-template-columns:repeat(2,1fr)}.hero-copy{text-align:center}.actions{justify-content:center}.stamp{right:5px}.about-grid{gap:20px}}
 @media(max-width:560px){header{height:72px}.brand{font-size:21px}.brandmark{width:42px;height:42px}.navbtn{padding:12px 14px;font-size:13px}.hero-grid{gap:26px}h1{font-size:37px}.lead{font-size:16px}.hero-photo img{height:270px;border-radius:24px}.cards{grid-template-columns:1fr}.service img{height:220px}section{padding:52px 0}.section-head h2,.about h2,.contact h2{font-size:29px}.checks{grid-template-columns:1fr 1fr}.stamp{width:92px;height:92px;font-size:12px}.stamp b{font-size:22px}}
 </style>
-<!-- TikTok Pixel Code Start -->
-<script>
-!function (w, d, t) {
-  w.TiktokAnalyticsObject=t;var ttq=w[t]=w[t]||[];ttq.methods=["page","track","identify","instances","debug","on","off","once","ready","alias","group","enableCookie","disableCookie","holdConsent","revokeConsent","grantConsent"],ttq.setAndDefer=function(t,e){t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}};for(var i=0;i<ttq.methods.length;i++)ttq.setAndDefer(ttq,ttq.methods[i]);ttq.instance=function(t){for(
-var e=ttq._i[t]||[],n=0;n<ttq.methods.length;n++)ttq.setAndDefer(e,ttq.methods[n]);return e},ttq.load=function(e,n){var r="https://analytics.tiktok.com/i18n/pixel/events.js",o=n&&n.partner;ttq._i=ttq._i||{},ttq._i[e]=[],ttq._i[e]._u=r,ttq._t=ttq._t||{},ttq._t[e]=+new Date,ttq._o=ttq._o||{},ttq._o[e]=n||{};n=document.createElement("script")
-;n.type="text/javascript",n.async=!0,n.src=r+"?sdkid="+e+"&lib="+t;e=document.getElementsByTagName("script")[0];e.parentNode.insertBefore(n,e)};
-
-
-  ttq.load('DCE9D0RC77U4MQDEK5VG');
-  ttq.page();
-}(window, document, 'ttq');
-</script>
-<!-- TikTok Pixel Code End --></head>
-
-<script>
-document.addEventListener('click', function(e) {
-  const link = e.target.closest('a');
-  if (!link || !window.ttq) return;
-
-  const href = (link.getAttribute('href') || '').toLowerCase();
-
-  if (href.startsWith('tel:')) {
-    ttq.track('Contact');
-  }
-
-  if (
-    href.includes('wa.me') ||
-    href.includes('whatsapp.com')
-  ) {
-    ttq.track('Contact');
-  }
-});
-</script>
+</head>
 <body>
 <header><div class="wrap nav">
 <a class="brand" href="#"><span class="brandmark">✦</span><span>أون كلين<small>ON CLEAN • تنظيف وراحة</small></span></a>
@@ -85,4 +69,40 @@ document.addEventListener('click', function(e) {
 </main>
 <div class="float"><a class="wa" href="https://wa.me/966558065023" aria-label="واتساب">◉</a><a class="call" href="tel:0558065023" aria-label="اتصال">☎</a></div>
 <footer>© 2026 أون كلين ON CLEAN — جميع الحقوق محفوظة</footer>
+
+<!-- ON CLEAN TikTok Pixel Events -->
+<script>
+(function () {
+  function trackTikTokEvent(name) {
+    if (window.ttq && typeof window.ttq.track === 'function') {
+      window.ttq.track(name);
+    }
+  }
+
+  // LandingPageView: this page is the website landing page.
+  window.addEventListener('load', function () {
+    trackTikTokEvent('LandingPageView');
+  });
+
+  // Contact: count clicks on WhatsApp and phone contact links.
+  document.addEventListener('click', function (event) {
+    var link = event.target.closest('a[href]');
+    if (!link) return;
+    var href = link.getAttribute('href') || '';
+    if (href.indexOf('wa.me/') !== -1 || href.indexOf('api.whatsapp.com/') !== -1 || href.indexOf('tel:') === 0) {
+      trackTikTokEvent('Contact');
+    }
+  });
+
+  // EngagedSession: count a session after 10 seconds of active page viewing.
+  var engagedSent = false;
+  window.setTimeout(function () {
+    if (!engagedSent && document.visibilityState === 'visible') {
+      engagedSent = true;
+      trackTikTokEvent('EngagedSession');
+    }
+  }, 10000);
+})();
+</script>
+
 </body></html>
